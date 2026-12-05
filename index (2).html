@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESGO CHAT indir</title>
+<style>
+:root{
+  --bg:#0e1b1b; --panel:#162828; --line:#2a4242;
+  --text:#edf3ee; --muted:#9db3ad; --accent:#f0c869; --accent-ink:#1c1606;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  line-height:1.6; padding:24px 20px 48px;
+}
+main{max-width:520px; margin:0 auto}
+h1{
+  font-size:clamp(2.6rem,13vw,4rem); line-height:.95; margin:40px 0 14px;
+  font-weight:800; letter-spacing:-.02em;
+}
+.lead{color:var(--muted); font-size:1.05rem; margin:0 0 28px; max-width:34ch}
+.dl{
+  display:block; width:100%; text-align:center; text-decoration:none;
+  background:var(--accent); color:var(--accent-ink);
+  font-size:1.2rem; font-weight:700; padding:18px 20px; border-radius:14px;
+  transition:transform .12s ease;
+}
+.dl:active{transform:scale(.98)}
+.dl:focus-visible{outline:3px solid var(--text); outline-offset:3px}
+.meta{color:var(--muted); font-size:.9rem; margin:10px 2px 0}
+h2{font-size:1.25rem; margin:44px 0 14px}
+ol{list-style:none; counter-reset:s; padding:0; margin:0}
+li{
+  counter-increment:s; position:relative;
+  background:var(--panel); border:1px solid var(--line); border-radius:12px;
+  padding:14px 16px 14px 56px; margin-bottom:10px;
+}
+li::before{
+  content:counter(s); position:absolute; left:16px; top:14px;
+  width:28px; height:28px; border-radius:50%;
+  background:var(--accent); color:var(--accent-ink);
+  font-weight:700; text-align:center; line-height:28px; font-size:.95rem;
+}
+li b{color:var(--accent)}
+.note{
+  border-left:3px solid var(--accent); padding:4px 0 4px 14px;
+  color:var(--muted); margin:28px 0 0;
+}
+.note strong{color:var(--text)}
+footer{color:var(--muted); font-size:.85rem; margin-top:48px}
+</style>
+</head>
+<body>
+<main>
+  <h1>RESGO CHAT</h1>
+  <p class="lead">Android için sohbet uygulaması. Aşağıdaki düğmeyle APK dosyasını indirip telefonuna kurabilirsin.</p>
+
+  <a class="dl" href="https://github.com/musaberdiyew382-cmyk/resgochat/releases/latest/download/ResgoChat.apk">Yükle / İndir</a>
+  <p class="meta">Sürüm 1.0 · Android · 2,94 MB</p>
+
+  <h2>Nasıl kurulur?</h2>
+  <ol>
+    <li><b>Yükle / İndir</b> düğmesine dokun.</li>
+    <li>Tarayıcı “Dosya zararlı olabilir” derse <b>Yine de indir</b> seç. Bu uyarı, Play Store dışından inen her APK için çıkar.</li>
+    <li>İndirme bitince dosyaya dokun. Telefon izin isterse <b>Bu kaynaktan izin ver</b> seçeneğini aç ve geri dön.</li>
+    <li><b>Yükle</b> düğmesine bas. Play Protect uyarı verirse <b>Yine de yükle</b> de.</li>
+  </ol>
+
+  <p class="note"><strong>İndirme %100’de takılırsa:</strong> Chrome’da sağ üstteki üç noktaya dokun, <b>İndirilenler</b> bölümünü aç, dosyaya dokunup <b>Kur</b> seç.</p>
+
+  <footer>RESGO CHAT</footer>
+</main>
+</body>
+</html>
